@@ -1,4 +1,7 @@
 .shots*/
 .final/
+.legal/
+.shots*/
+*.log
 .DS_Store
 Thumbs.db
