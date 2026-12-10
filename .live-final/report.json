@@ -1,0 +1,125 @@
+{
+  "url": "https://yusufgunay-esq.github.io/wend-site/",
+  "errors": [],
+  "failed": [],
+  "desktop": {
+    "loadMs": 683,
+    "loaderMs": null,
+    "settledMs": 3372,
+    "vitals": {
+      "lcpMs": 736,
+      "lcpElement": "a",
+      "cls": 0
+    },
+    "height": 5162,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "The most beautiful loop from here."
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Wend. The most beautiful loop from here.",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    },
+    "idleMotion": false,
+    "idleAt": null
+  },
+  "mobile": {
+    "throttled": false,
+    "loadMs": 784,
+    "loaderMs": null,
+    "settledMs": 2883,
+    "vitals": {
+      "lcpMs": 804,
+      "lcpElement": "a.btn",
+      "cls": 0
+    },
+    "height": 7119,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "The most beautiful loop from here."
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Wend. The most beautiful loop from here.",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    }
+  },
+  "files": [
+    "D:\\Projelerim\\wend-site\\.live-final\\d-00-firstpaint.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\d-01-hero.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\d-02-scroll.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\k-01-focus.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\k-02-focus.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\k-03-focus.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\k-04-focus.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\h-01-rest.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\h-01-hover.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\m-01-hero.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\m-02-scroll.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\r-01-hero.png",
+    "D:\\Projelerim\\wend-site\\.live-final\\r-02-mid.png"
+  ],
+  "notes": [
+    "desktop FPS runs headless on a software GPU: treat it as a floor, not a measurement of real hardware",
+    "loadMs: ms from navigation to the load event, null if it had not fired after 30 s (desktop) or 60 s (phone); a heavy page takes long, while visitors see content at vitals.lcpMs. loaderMs: ms until the #loader ended, null when the page has none",
+    "settledMs: ms from navigation by which the first screen stopped changing, never before the fixed wait. null: still changing at the cap, either a long intro or continuous motion (a live shader, video); d-01-hero / m-01-hero tell which. reduced.moving: the screen was still changing 1.5 s after load with reduced motion on"
+  ],
+  "keyboard": {
+    "stops": [
+      "a \"Skip to content\"",
+      "a \"Wend\"",
+      "a \"The land\"",
+      "a \"Walk, run, ride\"",
+      "a \"By car\"",
+      "a \"Quiet by design\"",
+      "a \"Wend Plus\"",
+      "a \"TR\"",
+      "a \"Get the app\"",
+      "a \"Get it on Google Play\"",
+      "a \"Start on Google Play\"",
+      "a \"Get it on Google Play\""
+    ],
+    "skipLinkFirst": true,
+    "noVisibleFocus": [],
+    "invisibleFocus": [
+      "a \"Start on Google Play\""
+    ],
+    "stuck": false
+  },
+  "hover": {
+    "targets": [
+      {
+        "shot": "h-01",
+        "label": "a \"Get it on Google Play\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "opacity"
+        ]
+      }
+    ],
+    "noHoverChange": [],
+    "colorOnly": [],
+    "covered": [],
+    "cursorFollower": false
+  },
+  "reduced": {
+    "hiddenText": 0,
+    "moving": false
+  },
+  "a11y": {
+    "violations": [],
+    "serious": 0,
+    "contrastNeedsReview": 9
+  }
+}
