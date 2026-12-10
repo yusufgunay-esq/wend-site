@@ -1,12 +1,268 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wend</title>
-  <meta http-equiv="refresh" content="0; url=privacy.html">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wend. The most beautiful loop from here.</title>
+<meta name="description" content="Wend finds a scenic walking, running or riding loop from wherever you stand, coast and trails first, and draws it for you. Free on Google Play." />
+<link rel="canonical" href="https://yusufgunay-esq.github.io/wend-site/" />
+<link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/wend-site/" />
+<link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/wend-site/tr/" />
+<link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/wend-site/" />
+<link rel="icon" type="image/png" href="assets/icon.png" />
+<link rel="apple-touch-icon" href="assets/icon.png" />
+<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Wend" />
+<meta property="og:title" content="Wend. The most beautiful loop from here." />
+<meta property="og:description" content="A scenic walk, run or ride drawn from where you stand. Coast and trails first. Free on Google Play." />
+<meta property="og:url" content="https://yusufgunay-esq.github.io/wend-site/" />
+<meta property="og:image" content="https://yusufgunay-esq.github.io/wend-site/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Wend. The most beautiful loop from here." />
+<meta name="twitter:description" content="A scenic walk, run or ride drawn from where you stand. Coast and trails first. Free on Google Play." />
+<meta name="twitter:image" content="https://yusufgunay-esq.github.io/wend-site/assets/og.png" />
+<link rel="stylesheet" href="styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Wend",
+  "alternateName": "Wend: Scenic Walking Routes",
+  "description": "Wend finds a scenic walking, running or riding loop from wherever you stand and draws it for you, coast and trails first.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Android",
+  "url": "https://yusufgunay-esq.github.io/wend-site/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.gunaystudio.wend",
+  "image": "https://yusufgunay-esq.github.io/wend-site/assets/icon.png",
+  "screenshot": "https://yusufgunay-esq.github.io/wend-site/assets/land-map.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "Günay Studio", "email": "wendapp.support@gmail.com" }
+}
+</script>
 </head>
 <body>
-  <p>Redirecting to <a href="privacy.html">Privacy Policy</a>...</p>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="wordmark" href="./" aria-label="Wend home">
+    <svg class="loop" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 21c-3.4-1.2-4.6-5.4-2.6-8.4 2.4-3.6 8.2-4.5 12.4-2.6 4.9 2.2 6.7 8.3 3.9 12.6-2.4 3.7-8.1 4.8-12.1 2.5-2.6-1.5-3.6-4.9-2.2-7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span>Wend</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#land">The land</a>
+    <a href="#modes">Walk, run, ride</a>
+    <a href="#car">By car</a>
+    <a href="#quiet">Quiet by design</a>
+    <a href="#plus">Wend Plus</a>
+  </nav>
+  <div class="nav-right">
+    <a class="lang" href="tr/" lang="tr" hreflang="tr">TR</a>
+    <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.gunaystudio.wend">Get the app</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-map" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <mask id="fade"><rect width="1440" height="900" fill="white"/><radialGradient id="m" cx="0.62" cy="0.5" r="0.62"><stop offset="0.55" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><rect width="1440" height="900" fill="url(#m)"/></mask>
+      </defs>
+      <g mask="url(#fade)">
+        <rect width="1440" height="900" fill="var(--ground)"/>
+        <g stroke="var(--street)" stroke-width="1.4" fill="none">
+          <path d="M120 80 L 640 900"/><path d="M280 60 L 780 900"/><path d="M470 40 L 900 820"/><path d="M700 30 L 1020 760"/><path d="M920 20 L 1140 700"/><path d="M1140 10 L 1290 640"/>
+          <path d="M40 220 L 1440 330"/><path d="M20 380 L 1440 470"/><path d="M0 540 L 1380 610"/>
+          <path d="M760 0 L 700 380"/><path d="M860 40 L 830 420"/><path d="M980 120 L 960 500"/>
+        </g>
+        <g fill="var(--forest)" opacity=".6">
+          <path d="M980 120 q 90 -30 150 20 q 40 40 -10 90 q -80 60 -150 10 q -50 -60 10 -120 Z"/>
+          <path d="M1180 420 q 70 -20 120 30 q 30 50 -20 80 q -80 40 -120 -10 q -30 -60 20 -100 Z"/>
+        </g>
+        <path d="M0 640 C 210 610 330 700 520 690 C 760 678 900 760 1080 820 C 1220 866 1330 880 1440 888 L1440 900 L0 900 Z" fill="var(--sea)"/>
+        <path d="M0 640 C 210 610 330 700 520 690 C 760 678 900 760 1080 820 C 1220 866 1330 880 1440 888" fill="none" stroke="var(--coast)" stroke-width="2"/>
+        <path class="route" pathLength="1" d="M 900 360 C 860 330 780 340 720 380 C 650 426 640 512 700 560 C 760 608 850 594 884 536 C 908 494 900 444 870 416 C 842 392 800 394 778 420 C 758 444 766 472 792 482" fill="none" stroke="var(--route)" stroke-width="3.2" stroke-linecap="round"/>
+        <circle class="dot" cx="792" cy="482" r="6" fill="var(--route)"/>
+        <circle class="ring" cx="792" cy="482" r="12" fill="none" stroke="var(--route)" stroke-width="2"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Walking, running and riding</p>
+      <h1>The most beautiful loop <span class="serif">from here.</span></h1>
+      <p class="lede">Wend reads the land around you, coast and trails first, and draws a loop worth your time. Twenty minutes or a whole day. Just walk.</p>
+      <div class="cta-row">
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.gunaystudio.wend">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.5-8.5L4 3.5Z" fill="currentColor"/><path d="M4 3.5 15.5 9l2.7-1.6c.9-.5.9-2.3 0-2.8L15.5 3.5 4 3.5Z" opacity=".55" fill="currentColor"/><path d="M4 20.5 15.5 15l2.7 1.6c.9.5.9 2.3 0 2.8L15.5 20.5 4 20.5Z" opacity=".55" fill="currentColor"/></svg>
+          <span>Get it on <b>Google Play</b></span>
+        </a>
+        <p class="soon">iPhone version on the way.</p>
+      </div>
+    </div>
+
+    <div class="hero-phone">
+      <figure class="shot hero-shot">
+        <picture>
+          <source srcset="assets/screen2.webp" type="image/webp" />
+          <img src="assets/screen2.png" width="820" height="1270" alt="Wend app drawing a one hour walking loop along the coast, with walk, run and ride modes" fetchpriority="high" />
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="land">
+  <div class="split">
+    <div class="copy reveal">
+      <p class="eyebrow">The land comes first</p>
+      <h2>A street only makes the cut when it is beautiful.</h2>
+      <p>Most apps send you down the streets everyone already uses. Wend scores the ground itself: the shoreline, forest paths, viewpoints, quiet lanes and old stones. Then it builds a loop that starts and ends where you stand, and names what you will pass on the way.</p>
+      <p>Coves, beaches, cliffs, lakeshores, peaks, waterfalls, lighthouses and ancient sites. Marked hiking routes, and the small paths many maps never show.</p>
+    </div>
+    <div class="visual reveal">
+      <figure class="shot wide-shot">
+        <picture>
+          <source srcset="assets/land-map.webp" type="image/webp" />
+          <img src="assets/land-map.png" width="850" height="720" alt="A bordeaux route looping past three beaches on the coast map" loading="lazy" />
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="modes">
+  <div class="split rev">
+    <div class="copy reveal">
+      <p class="eyebrow">Walk, run or ride</p>
+      <h2>Three ways to move. Three different routes.</h2>
+      <p>Runs avoid stairs and soft sand. Rides keep to ways open to bikes and never turn the wrong way into a one-way street. Walking takes the pretty way, because that is the point.</p>
+      <p>Tap a cove, a viewpoint or an old castle on the map and the route bends to pass it. Up to six stops.</p>
+    </div>
+    <div class="visual reveal">
+      <figure class="shot">
+        <picture>
+          <source srcset="assets/modes-card.webp" type="image/webp" />
+          <img src="assets/modes-card.png" width="850" height="830" alt="The route sheet with walk, run and ride selected and a one hour duration" loading="lazy" />
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="car">
+  <div class="split">
+    <div class="copy reveal">
+      <p class="eyebrow">Go further by car</p>
+      <h2>Park the car. Walk somewhere unforgettable.</h2>
+      <p>Pick 5, 15 or 30 miles and Wend shows the places worth the drive, each with the walk waiting there. Park wherever you like and the loop starts from your car. The way back is drawn apart from the walk.</p>
+    </div>
+    <div class="visual reveal">
+      <figure class="shot">
+        <picture>
+          <source srcset="assets/screen4.webp" type="image/webp" />
+          <img src="assets/screen4.png" width="850" height="1390" alt="Drive range circle around the parked car with nearby ancient sites and a national park" loading="lazy" />
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section quiet" id="quiet">
+  <p class="eyebrow reveal">Quiet by design</p>
+  <h2 class="reveal">Everything you need. Nothing asking for attention.</h2>
+  <div class="grid">
+    <article class="feature reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      <h3>The weather, quietly</h3>
+      <p>On a windy day the route leans into the trees. In the heat it looks for shade. After rain it keeps to firm ground. No forecast screen, just a better walk.</p>
+    </article>
+    <article class="feature reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M9.3 19V5M14.7 19v-7M20 19V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg>
+      <h3>A pace that learns you</h3>
+      <p>Times come from your own walks and the climb ahead, not a fixed guess.</p>
+    </article>
+    <article class="feature reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/></svg>
+      <h3>A journal worth keeping</h3>
+      <p>Every walk is saved on its own, as a small map you will want to look back on. Send your walks to Health Connect if you like.</p>
+    </article>
+    <article class="feature reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.8" width="10" height="18.4" rx="2.4" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10.5 5.4h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 10v5l-1.8-1.8M12 15l1.8-1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <h3>Phone in pocket</h3>
+      <p>Tracking keeps going with the screen locked. Drift off the route and a gentle buzz shows the shortest way back. Alerts can reach your paired watch.</p>
+    </article>
+    <article class="feature reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/><path d="M4 8.5 12 13l8-4.5M12 13v7" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/></svg>
+      <h3>Works offline</h3>
+      <p>When the signal goes, the route on your screen keeps working. Wend Plus downloads a whole region before you leave.</p>
+    </article>
+    <article class="feature reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      <h3>No account. No ads.</h3>
+      <p>Open it and walk. There is nothing to sign up for, nothing to keep up with, and no feed to check.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="plus">
+  <div class="plus-card reveal">
+    <div class="plus-copy">
+      <p class="eyebrow">Wend Plus</p>
+      <h2>For the days you go further.</h2>
+      <p>Unlimited car trips, with one free every week. Walk planning anywhere in the world. Offline maps for a whole region. Routes sent to your watch. Try the yearly plan free for 14 days.</p>
+      <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=com.gunaystudio.wend">Start on Google Play</a>
+    </div>
+    <div class="plus-phone">
+      <figure class="shot plus-shot">
+        <picture>
+          <source srcset="assets/screen5.webp" type="image/webp" />
+          <img src="assets/screen5.png" width="850" height="1390" alt="The same coastal route in the app's dark map style" loading="lazy" />
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <p class="eyebrow reveal">Free to start</p>
+  <h2 class="reveal">Your next walk is already nearby.</h2>
+  <div class="cta-row center reveal">
+    <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.gunaystudio.wend">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.5-8.5L4 3.5Z" fill="currentColor"/><path d="M4 3.5 15.5 9l2.7-1.6c.9-.5.9-2.3 0-2.8L15.5 3.5 4 3.5Z" opacity=".55" fill="currentColor"/><path d="M4 20.5 15.5 15l2.7 1.6c.9.5.9 2.3 0 2.8L15.5 20.5 4 20.5Z" opacity=".55" fill="currentColor"/></svg>
+      <span>Get it on <b>Google Play</b></span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg class="loop" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 21c-3.4-1.2-4.6-5.4-2.6-8.4 2.4-3.6 8.2-4.5 12.4-2.6 4.9 2.2 6.7 8.3 3.9 12.6-2.4 3.7-8.1 4.8-12.1 2.5-2.6-1.5-3.6-4.9-2.2-7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Wend by Günay Studio</span>
+    </div>
+    <div class="foot-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="hesap-silme.html">Delete account</a>
+      <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="mailto:wendapp.support@gmail.com">Contact</a>
+    </div>
+    <p class="fine">© 2026 Günay Studio. Map data © OpenStreetMap contributors.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,36 @@
+# Wend
+
+> Wend finds a scenic walking, running or riding loop from wherever you stand and draws it for you.
+> Coast, trails and viewpoints first. A street only enters a route when it is beautiful.
+> Free on Google Play: https://play.google.com/store/apps/details?id=com.gunaystudio.wend
+
+## Product
+
+- Name: Wend (by Günay Studio)
+- What it does: reads the land around the user (shoreline, forest paths, viewpoints, quiet streets), scores it for beauty, then draws three loop routes that start and end where the user stands.
+- Modes: walking, running, cycling. Each gets a different route. Runs avoid stairs and soft sand; rides never go the wrong way down a one-way street.
+- Stops: tap up to six places on the map (a cove, a viewpoint, a ruin) and the route bends to pass them.
+- Weather aware: windy days lean into tree cover, heat looks for shade, after rain it keeps to firm ground. There is no forecast screen.
+- Car trips: pick 5, 15 or 30 miles and Wend lists places worth the drive, each with the walk waiting there. The loop starts from the parked car; the way back is drawn separately.
+- Guidance: tracking continues with the screen locked; off-route gives a gentle buzz and the shortest way back; alerts can reach a paired watch.
+- Pace: durations come from the user's own walks and the climb ahead, not a fixed guess.
+- Journal: every walk is saved as a small map. Health Connect export is optional.
+- Offline: the loaded route keeps working without signal; Wend Plus downloads whole regions in advance.
+- Privacy: no account, no ads, no feed. Optional sharing of trimmed route samples and app activity; deletion in Wend > Privacy.
+- Pricing: free core; Wend Plus subscription (unlimited car trips, worldwide planning, offline regions, watch routes), 14-day free trial on the yearly plan.
+- Platforms: Android now, iPhone planned.
+
+## Pages
+
+- [Home (English)](https://yusufgunay-esq.github.io/wend-site/): product overview and download link.
+- [Ana sayfa (Türkçe)](https://yusufgunay-esq.github.io/wend-site/tr/): ürün tanıtımı ve indirme bağlantısı.
+- [Privacy](https://yusufgunay-esq.github.io/wend-site/privacy.html): what the app collects, why, how long, how to delete.
+- [Gizlilik](https://yusufgunay-esq.github.io/wend-site/gizlilik.html): uygulamanın topladığı veriler ve silme yolu.
+- [Terms of Service](https://yusufgunay-esq.github.io/wend-site/terms.html): subscriptions, cancellation, outdoor safety.
+- [Account deletion](https://yusufgunay-esq.github.io/wend-site/hesap-silme.html): in-app and by e-mail, English and Turkish.
+
+Contact: wendapp.support@gmail.com
+
+## Credits
+
+- Map data (c) OpenStreetMap contributors.

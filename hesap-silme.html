@@ -1,80 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wend Account Deletion</title>
-  <style>
-    :root {
-      --bg: #F4F2EC;
-      --surface: #FFFFFF;
-      --text: #1C1C1E;
-      --text-muted: #56565B;
-      --line: rgba(0, 0, 0, 0.08);
-      --accent: #A11D3F;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141416;
-        --surface: #1C1C1E;
-        --text: #F5F5F7;
-        --text-muted: #98989D;
-        --line: rgba(255, 255, 255, 0.12);
-        --accent: #FF6F8E;
-      }
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      padding: 40px 20px;
-    }
-    .container {
-      max-width: 680px;
-      margin: 0 auto;
-      background: var(--surface);
-      padding: 48px;
-      border-radius: 24px;
-      border: 1px solid var(--line);
-    }
-    h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.5px; }
-    .date { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
-    h2 { font-size: 18px; font-weight: 600; margin-top: 28px; margin-bottom: 10px; color: var(--text); }
-    p { margin-bottom: 16px; color: var(--text); font-size: 15px; }
-    .lang-switch { margin-bottom: 24px; font-size: 14px; }
-    .lang-switch a { color: var(--accent); text-decoration: none; }
-  </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Account deletion. Wend</title>
+<meta name="description" content="How to delete your Wend account and the data tied to it, in the app or by e-mail." />
+<link rel="canonical" href="https://yusufgunay-esq.github.io/wend-site/hesap-silme.html" />
+<link rel="icon" type="image/png" href="assets/icon.png" />
+<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Wend" />
+<meta property="og:title" content="Wend Account Deletion" />
+<meta property="og:url" content="https://yusufgunay-esq.github.io/wend-site/hesap-silme.html" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>Wend Account Deletion / Hesap Silme</h1>
-    <div class="date">Effective: November 2, 2026</div>
+<a class="skip" href="#main">Skip to content</a>
 
-    <p>App: <strong>Wend</strong> (com.gunaystudio.wend). Developer: Yusuf Günay (Günay Studio), Istanbul, Türkiye. Contact: wendapp.support@gmail.com</p>
+<header class="nav">
+  <a class="wordmark" href="./" aria-label="Wend home">
+    <svg class="loop" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 21c-3.4-1.2-4.6-5.4-2.6-8.4 2.4-3.6 8.2-4.5 12.4-2.6 4.9 2.2 6.7 8.3 3.9 12.6-2.4 3.7-8.1 4.8-12.1 2.5-2.6-1.5-3.6-4.9-2.2-7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span>Wend</span>
+  </a>
+  <nav class="nav-links" aria-label="Pages">
+    <a href="./">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.gunaystudio.wend">Get the app</a>
+  </div>
+</header>
 
-    <h2>Delete your account in the app</h2>
-    <p>Open Wend &gt; Profile, tap <strong>Delete account</strong> and confirm. Wend deletes your sign-in (name, e-mail address and user ID) and the shared walks stored for it, then returns the app to anonymous use. Your journal stays on your phone; delete it by clearing the app's data.</p>
+<main id="main" class="doc">
+  <p class="eyebrow">Account deletion</p>
+  <h1>Delete your Wend account</h1>
+  <p class="doc-meta">Effective: November 2, 2026 · App: Wend (com.gunaystudio.wend) · Developer: Yusuf Günay (Günay Studio), Istanbul, Türkiye · <a href="mailto:wendapp.support@gmail.com">wendapp.support@gmail.com</a></p>
 
-    <h2>Delete your account without the app</h2>
-    <p>If you no longer have the app or the phone, e-mail wendapp.support@gmail.com from the address you signed in with, with the subject "Delete my Wend account". We will delete your sign-in and any shared walks stored under it, and confirm by e-mail. We handle these requests by hand and aim to finish within 30 days.</p>
+  <h2>Delete your account in the app</h2>
+  <p>Open Wend &gt; Profile, tap <em>Delete account</em> and confirm. Wend deletes your sign-in (name, e-mail address and user ID) and the shared walks stored for it, then returns the app to anonymous use. Your journal stays on your phone; delete it by clearing the app's data.</p>
 
-    <h2>What is deleted, and what is not</h2>
-    <p>Deleted: your Firebase sign-in record (name, e-mail address, user ID) and the shared walks stored under that ID. Shared walks that are not tied to your ID after reinstalling an app can only be found with your help; mention the approximate dates when you write to us.</p>
-    <p>Not deleted by the app: Wend Plus purchases stay with Google Play, and you manage subscriptions in Google Play. The customer record in our purchase service (RevenueCat) cannot be deleted from the app because Wend has no server; we delete it by hand when you ask. Anonymous usage statistics that do not identify you may be kept in aggregate form.</p>
+  <h2>Delete your account without the app</h2>
+  <p>If you no longer have the app or the phone, e-mail <a href="mailto:wendapp.support@gmail.com">wendapp.support@gmail.com</a> from the address you signed in with, with the subject "Delete my Wend account". We will delete your sign-in and any shared walks stored under it, and confirm by e-mail. We handle these requests by hand and aim to finish within 30 days.</p>
 
+  <h2>What is deleted, and what is not</h2>
+  <p><strong>Deleted:</strong> your Firebase sign-in record (name, e-mail address, user ID) and the shared walks stored under that ID. Shared walks that are not tied to your ID after reinstalling an app can only be found with your help; mention the approximate dates when you write to us.</p>
+  <p><strong>Not deleted by the app:</strong> Wend Plus purchases stay with Google Play, and you manage subscriptions in Google Play. The customer record in our purchase service (RevenueCat) cannot be deleted from the app because Wend has no server; we delete it by hand when you ask. Anonymous usage statistics that do not identify you may be kept in aggregate form.</p>
+
+  <div lang="tr">
     <h2>Hesabını uygulamada sil</h2>
-    <p>Wend &gt; Profil bölümünde <strong>Hesabı sil</strong> satırına dokun ve onayla. Wend giriş kaydını (ad, e-posta adresi, kullanıcı kimliği) ve bu kimliğe bağlı paylaşılan yürüyüşleri siler, ardından uygulamayı anonim kullanıma döndürür. Yürüyüş defterin telefonunda kalır; silmek için uygulamanın verilerini temizle.</p>
+    <p>Wend &gt; Profil bölümünde <em>Hesabı sil</em> satırına dokun ve onayla. Wend giriş kaydını (ad, e-posta adresi, kullanıcı kimliği) ve bu kimliğe bağlı paylaşılan yürüyüşleri siler, ardından uygulamayı anonim kullanıma döndürür. Yürüyüş defterin telefonunda kalır; silmek için uygulamanın verilerini temizle.</p>
 
     <h2>Uygulama olmadan sil</h2>
-    <p>Uygulamaya ya da telefona artık erişemiyorsan, giriş yaptığın adresten wendapp.support@gmail.com adresine "Wend hesabımı sil" konusuyla yaz. Giriş kaydını ve ona bağlı paylaşılan yürüyüşleri sileriz, e-postayla haber veririz. Bu talepleri elle yürütürüz ve 30 gün içinde tamamlamayı hedefleriz.</p>
+    <p>Uygulamaya ya da telefona artık erişemiyorsan, giriş yaptığın adresten <a href="mailto:wendapp.support@gmail.com">wendapp.support@gmail.com</a> adresine "Wend hesabımı sil" konusuyla yaz. Giriş kaydını ve ona bağlı paylaşılan yürüyüşleri sileriz, e-postayla haber veririz. Bu talepleri elle yürütürüz ve 30 gün içinde tamamlamayı hedefleriz.</p>
 
     <h2>Neler silinir, neler silinmez</h2>
-    <p>Silinen: Firebase giriş kaydın (ad, e-posta, kullanıcı kimliği) ve bu kimliğe bağlı paylaşılan yürüyüşler. Uygulamayı yeniden yükledikten sonra kimliğine bağlanamayan paylaşılmış yürüyüşler ancak senin yardımınla bulunabilir; yazarken yaklaşık tarihleri belirt.</p>
-    <p>Uygulamadan silinmeyen: Wend Plus satın alımların Google Play'de kalır, abonelikleri Google Play'den yönetirsin. Satın alma servisimizdeki (RevenueCat) müşteri kaydı uygulamadan silinemez, çünkü Wend'in sunucusu yoktur; talep ettiğinde elle sileriz. Seni tanımlamayan anonim kullanım istatistikleri toplu halde kalabilir.</p>
-
-    <p><a href="privacy.html">Privacy Policy</a> · <a href="gizlilik.html">Gizlilik Politikası</a></p>
+    <p><strong>Silinen:</strong> Firebase giriş kaydın (ad, e-posta, kullanıcı kimliği) ve bu kimliğe bağlı paylaşılan yürüyüşler. Uygulamayı yeniden yükledikten sonra kimliğine bağlanamayan paylaşılmış yürüyüşler ancak senin yardımınla bulunabilir; yazarken yaklaşık tarihleri belirt.</p>
+    <p><strong>Uygulamadan silinmeyen:</strong> Wend Plus satın alımların Google Play'de kalır, abonelikleri Google Play'den yönetirsin. Satın alma servisimizdeki (RevenueCat) müşteri kaydı uygulamadan silinemez, çünkü Wend'in sunucusu yoktur; talep ettiğinde elle sileriz. Seni tanımlamayan anonim kullanım istatistikleri toplu halde kalabilir.</p>
   </div>
+
+  <p class="doc-note">Map data © OpenStreetMap contributors.</p>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg class="loop" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 21c-3.4-1.2-4.6-5.4-2.6-8.4 2.4-3.6 8.2-4.5 12.4-2.6 4.9 2.2 6.7 8.3 3.9 12.6-2.4 3.7-8.1 4.8-12.1 2.5-2.6-1.5-3.6-4.9-2.2-7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Wend by Günay Studio</span>
+    </div>
+    <div class="foot-links">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="gizlilik.html" lang="tr" hreflang="tr">Gizlilik</a>
+      <a href="terms.html">Terms</a>
+    </div>
+    <p class="fine">© 2026 Günay Studio. Map data © OpenStreetMap contributors.</p>
+  </div>
+</footer>
 </body>
 </html>
