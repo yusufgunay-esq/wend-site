@@ -2,7 +2,7 @@
 
 > Wend finds a scenic walking, running or riding loop from wherever you stand and draws it for you.
 > Coast, trails and viewpoints first. A street only enters a route when it is beautiful.
-> Free on Google Play: https://play.google.com/store/apps/details?id=com.gunaystudio.wend
+> Early access by request: wendapp.support@gmail.com. Public release on Google Play is coming; the iPhone version follows.
 
 ## Product
 
@@ -18,7 +18,7 @@
 - Offline: the loaded route keeps working without signal; Wend Plus downloads whole regions in advance.
 - Privacy: no account, no ads, no feed. Optional sharing of trimmed route samples and app activity; deletion in Wend > Privacy.
 - Pricing: free core; Wend Plus subscription (unlimited car trips, worldwide planning, offline regions, watch routes), 14-day free trial on the yearly plan.
-- Platforms: Android now, iPhone planned.
+- Platforms: Android (early access by request), iPhone planned.
 
 ## Pages
 

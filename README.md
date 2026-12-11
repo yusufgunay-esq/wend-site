@@ -25,6 +25,14 @@ Support address everywhere on the site: `wendapp.support@gmail.com` (same as `SU
 
 No build step, no framework, no dependencies. Static files are served as they are.
 
+## The one launch switch
+
+While the Google Play listing is still in internal testing, every call to action is
+`mailto:wendapp.support@gmail.com?subject=Wend early access` ("Request early access").
+The day the listing goes public, replace that address with
+`https://play.google.com/store/apps/details?id=com.gunaystudio.wend` in the EN page, the TR page,
+the four legal pages and `llms.txt`, and change the labels back to "Get it on Google Play".
+
 ## Rules
 
 - Every sentence must describe something the app actually does. When a feature changes, the copy changes with it.
