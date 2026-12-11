@@ -4,6 +4,7 @@
 .live*/
 .hero*/
 .v2/
+.v3/
 *.log
 .DS_Store
 Thumbs.db
