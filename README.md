@@ -37,7 +37,7 @@ the four legal pages and `llms.txt`, and change the labels back to "Get it on Go
 
 - Every sentence must describe something the app actually does. When a feature changes, the copy changes with it.
 - English is the primary language, Turkish is the second. Keep both pages in step, including `hreflang`, `sitemap.xml` and `llms.txt`.
-- Screenshots are cropped from `store/listing/en-US/images/phoneScreenshots/` in the app repo. Keep the OpenStreetMap attribution visible inside them and in the footer.
+- Screenshots are real 390x844 app captures (EN and TR, light and dark), taken from the built app in a browser. Full-resolution originals live in the app repo under `store/site-shots/`. Keep the OpenStreetMap attribution visible in the map screenshots and in the footer.
 - Absolute site paths appear only in `404.html` (`/wend-site/`). If a custom domain is added, that file and the canonical/OG URLs are the things to change.
 
 ## Preview locally

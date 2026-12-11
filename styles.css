@@ -270,7 +270,7 @@ a { color: inherit; }
 .shot {
   margin: 0;
   width: 100%;
-  max-width: 430px;
+  max-width: 340px;
   overflow: hidden;
   border-radius: 30px;
   background: var(--card);
@@ -279,9 +279,8 @@ a { color: inherit; }
     0 30px 70px -26px rgba(24, 20, 18, .38);
 }
 .shot img { display: block; width: 100%; }
-.hero-shot { max-width: 330px; border-radius: 36px; }
-.wide-shot { max-width: 560px; }
-.plus-shot { max-width: 290px; }
+.hero-shot { max-width: 300px; border-radius: 34px; }
+.plus-shot { max-width: 270px; }
 
 /* ---------- sections ---------- */
 

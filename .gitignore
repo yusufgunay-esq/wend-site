@@ -3,6 +3,7 @@
 .legal/
 .live*/
 .hero*/
+.v2/
 *.log
 .DS_Store
 Thumbs.db
