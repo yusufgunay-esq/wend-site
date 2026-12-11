@@ -5,6 +5,7 @@
 .hero*/
 .v2/
 .v3/
+.logo*/
 *.log
 .DS_Store
 Thumbs.db

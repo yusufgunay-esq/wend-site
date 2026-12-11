@@ -100,7 +100,7 @@ a { color: inherit; }
   letter-spacing: .01em;
   text-decoration: none;
 }
-.wordmark .loop { width: 22px; height: 22px; color: var(--route); }
+.wordmark .mark { width: 28px; height: 28px; flex: none; border-radius: 8px; }
 
 .nav-links {
   display: flex;
@@ -428,7 +428,7 @@ a { color: inherit; }
   font-weight: 550;
   color: var(--ink);
 }
-.foot-brand .loop { width: 20px; height: 20px; color: var(--route); }
+.foot-brand .mark { width: 24px; height: 24px; flex: none; border-radius: 7px; }
 .foot-links { display: flex; gap: 10px 22px; flex-wrap: wrap; }
 .foot-links a { text-decoration: none; padding: 7px 0; }
 .foot-links a:hover { color: var(--ink); text-decoration: underline; }
