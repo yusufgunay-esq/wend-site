@@ -11,8 +11,8 @@
 <link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/wend-site/" />
 <link rel="icon" type="image/png" href="../assets/icon.png" />
 <link rel="apple-touch-icon" href="../assets/icon.png" />
-<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0F1215" media="(prefers-color-scheme: dark)" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Wend" />
 <meta property="og:title" content="Wend. Buradan çıkan en güzel döngü." />
@@ -27,6 +27,8 @@
 <meta name="twitter:title" content="Wend. Buradan çıkan en güzel döngü." />
 <meta name="twitter:description" content="Bulunduğun yerden çizilen manzaralı yürüyüş, koşu ve bisiklet döngüleri. Google Play'de ücretsiz." />
 <meta name="twitter:image" content="https://yusufgunay-esq.github.io/wend-site/assets/og.png" />
+<link rel="preload" href="../assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../assets/fonts/mona-sans-latin-ext-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="../styles.css" />
 <script type="application/ld+json">
 {
@@ -71,79 +73,11 @@
 <main id="main">
 
 <section class="hero">
-  <div class="hero-map" aria-hidden="true">
-    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <mask id="fade"><rect width="1440" height="900" fill="white"/><radialGradient id="m" cx="0.62" cy="0.5" r="0.62"><stop offset="0.55" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><rect width="1440" height="900" fill="url(#m)"/></mask>
-      </defs>
-      <g mask="url(#fade)">
-        <rect width="1440" height="900" fill="var(--ground)"/>
-        <g stroke="var(--street)" fill="none" opacity=".9">
-        <path d="M48 0 L62 900" stroke-width="1.3"/>
-        <path d="M92 0 L106 900" stroke-width="0.8"/>
-        <path d="M136 0 L150 900" stroke-width="0.8"/>
-        <path d="M180 0 L194 900" stroke-width="0.8"/>
-        <path d="M224 0 L238 900" stroke-width="1.3"/>
-        <path d="M268 0 L282 900" stroke-width="0.8"/>
-        <path d="M312 0 L326 900" stroke-width="0.8"/>
-        <path d="M356 0 L370 900" stroke-width="0.8"/>
-        <path d="M400 0 L414 900" stroke-width="1.3"/>
-        <path d="M444 0 L458 900" stroke-width="0.8"/>
-        <path d="M488 0 L502 900" stroke-width="0.8"/>
-        <path d="M532 0 L546 900" stroke-width="0.8"/>
-        <path d="M576 0 L590 900" stroke-width="1.3"/>
-        <path d="M620 0 L634 900" stroke-width="0.8"/>
-        <path d="M664 0 L678 900" stroke-width="0.8"/>
-        <path d="M708 0 L722 900" stroke-width="0.8"/>
-        <path d="M752 0 L766 900" stroke-width="1.3"/>
-        <path d="M796 0 L810 900" stroke-width="0.8"/>
-        <path d="M840 0 L854 900" stroke-width="0.8"/>
-        <path d="M884 0 L898 900" stroke-width="0.8"/>
-        <path d="M928 0 L942 900" stroke-width="1.3"/>
-        <path d="M972 0 L986 900" stroke-width="0.8"/>
-        <path d="M1016 0 L1030 900" stroke-width="0.8"/>
-        <path d="M1060 0 L1074 900" stroke-width="0.8"/>
-        <path d="M1104 0 L1118 900" stroke-width="1.3"/>
-        <path d="M1148 0 L1162 900" stroke-width="0.8"/>
-        <path d="M1192 0 L1206 900" stroke-width="0.8"/>
-        <path d="M1236 0 L1250 900" stroke-width="0.8"/>
-        <path d="M1280 0 L1294 900" stroke-width="1.3"/>
-        <path d="M1324 0 L1338 900" stroke-width="0.8"/>
-        <path d="M1368 0 L1382 900" stroke-width="0.8"/>
-        <path d="M1412 0 L1426 900" stroke-width="0.8"/>
-        <path d="M0 36 L1440 36" stroke-width="1.3"/>
-        <path d="M0 86 L1440 96" stroke-width="0.8"/>
-        <path d="M0 136 L1440 156" stroke-width="0.8"/>
-        <path d="M0 186 L1440 186" stroke-width="0.8"/>
-        <path d="M0 236 L1440 246" stroke-width="1.3"/>
-        <path d="M0 286 L1440 306" stroke-width="0.8"/>
-        <path d="M0 336 L1440 336" stroke-width="0.8"/>
-        <path d="M0 386 L1440 396" stroke-width="0.8"/>
-        <path d="M0 436 L1440 456" stroke-width="1.3"/>
-        <path d="M0 486 L1440 486" stroke-width="0.8"/>
-        <path d="M0 536 L1440 546" stroke-width="0.8"/>
-        <path d="M0 586 L1440 606" stroke-width="0.8"/>
-        <path d="M0 636 L1440 636" stroke-width="1.3"/>
-        <path d="M0 686 L1440 696" stroke-width="0.8"/>
-        <path d="M0 736 L1440 756" stroke-width="0.8"/>
-        <path d="M0 786 L1440 786" stroke-width="0.8"/>
-        <path d="M0 836 L1440 846" stroke-width="1.3"/>
-        <path d="M0 886 L1440 906" stroke-width="0.8"/>
-        <path d="M300 0 L760 900" stroke-width="1.6"/>
-        <path d="M900 0 L560 900" stroke-width="1.6"/>
-        <path d="M0 300 L1440 420" stroke-width="1.6"/>
-      </g>
-        <path d="M0 640 C 210 610 330 700 520 690 C 760 678 900 760 1080 820 C 1220 866 1330 880 1440 888 L1440 900 L0 900 Z" fill="var(--sea)"/>
-        <path d="M0 640 C 210 610 330 700 520 690 C 760 678 900 760 1080 820 C 1220 866 1330 880 1440 888" fill="none" stroke="var(--coast)" stroke-width="2"/>
-      </g>
-    </svg>
-  </div>
-
   <div class="hero-inner">
     <div class="hero-copy">
       <p class="eyebrow">Yürüyüş, koşu ve bisiklet</p>
-      <h1>Buradan çıkan <span class="serif">en güzel döngü.</span></h1>
-      <p class="lede">Wend çevrendeki araziyi okur, önce sahil ve patikalar; vaktine değecek bir döngü çizer. Yarım saat de olur, bütün gün de. Yola çık.</p>
+      <h1><span>Buradan çıkan</span> <span>en güzel</span> <span>döngü.</span></h1>
+      <p class="lede">Wend'i aç, en güzel yürüyüş hazır; önce sahil ve patikalar. Sokağın sönükse seni en yakın sahile ya da parka yürütür, ya da kısa bir sürüş önerir.</p>
       <div class="cta-row">
         <a class="btn btn-play" href="mailto:wendapp.support@gmail.com?subject=Wend%20erken%20erisim">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -153,124 +87,184 @@
       </div>
     </div>
 
-    <div class="hero-phone">
-      <figure class="shot hero-shot">
-        <img src="../assets/tr/hero.webp" width="780" height="1688" alt="Wend sahil boyunca bir döngü çiziyor: Sahil boyunca, 4,3 km, 64 dk, %60 deniz; yürüyüş, koşu ve bisiklet seçenekleri" fetchpriority="high" />
+    <fieldset class="picks">
+      <legend>Üç yer, üç öneri</legend>
+      <div>
+        <input type="radio" name="pick" id="pick-coast" checked />
+        <label class="pick" for="pick-coast">
+          <span class="pick-art"><svg class="art" viewBox="0 0 76 76" aria-hidden="true"><path class="line" pathLength="1" d="M13.4 19.8L16.2 20.4L15.1 22.4L13.5 25.4L13.8 26.8L14.3 28.8L15.8 29.3L17.2 30.5L20.3 32.8L21.7 33.9L23.5 35.3L25.0 36.5L26.7 37.7L28.3 39.1L29.5 40.2L30.5 41.3L31.8 41.1L30.0 43.0L29.5 44.7L28.2 46.8L26.4 48.8L24.6 50.5L24.6 51.9L23.0 54.2L21.1 54.5L20.2 55.7L17.6 58.0L14.8 59.8L13.2 60.8L12.0 61.6L13.2 60.8L14.8 59.8L17.3 58.1L19.6 55.2L21.1 54.5L23.0 54.2L24.0 52.9L24.6 51.4L25.9 49.0L28.2 46.8L29.6 45.2L29.5 43.7L31.2 41.6L32.5 40.7L36.0 40.1L40.4 39.9L43.9 39.8L47.9 37.9L49.2 36.1L50.8 36.3L53.5 32.2L55.4 28.7L57.3 25.1L59.1 21.6L60.3 19.4L62.2 16.9L62.9 15.9L64.0 14.4L62.9 15.9L62.2 16.9L60.3 19.4L59.1 21.6L57.3 25.1L55.4 28.7L53.5 32.2L51.6 35.8L49.2 36.1L48.4 37.4L44.8 39.8L40.4 39.9L36.0 40.1L33.5 40.2L31.8 41.1L30.5 41.3L29.5 40.2L28.3 39.1L26.7 37.7L25.3 36.6L25.4 33.7L25.5 32.4L25.9 29.6L26.5 26.7L26.7 25.1L26.8 23.5L25.2 23.2L21.6 22.5L19.7 22.0L16.2 20.4L13.4 19.8"/><circle class="start" cx="13.4" cy="19.8" r="4"/></svg></span>
+          <b>Kapıdan</b>
+          <small>İzmir, %75 deniz</small>
+        </label>
+      </div>
+      <div>
+        <input type="radio" name="pick" id="pick-car" />
+        <label class="pick" for="pick-car">
+          <span class="pick-art"><svg class="art" viewBox="0 0 76 76" aria-hidden="true"><path class="line" pathLength="1" d="M31.2 61.7L30.9 60.5L23.9 50.3L22.7 48.4L12.1 52.3L23.0 47.0L36.7 41.7L39.2 41.0L41.7 37.7L56.4 31.1L57.5 28.8L58.5 26.4L60.4 27.3L64.0 20.4L61.2 18.7L58.4 16.0L57.3 14.3L47.3 17.0L37.3 19.8L47.3 17.0L57.3 14.3L57.7 15.7L61.2 18.7L64.0 20.4L60.4 27.3L58.5 26.4L57.5 28.8L56.6 30.7L42.1 37.5L40.1 40.7L36.7 41.7L23.0 47.0L12.0 51.2L22.7 48.4L23.9 50.3L30.9 60.5L31.2 61.7L30.9 60.5L23.9 50.3L22.7 48.4L12.1 52.3L23.0 47.0L36.7 41.7L39.2 41.0L41.7 37.7L56.4 31.1L57.5 28.8L58.5 26.4L60.4 27.3L64.0 20.4L61.2 18.7L58.4 16.0L57.3 14.3L47.3 17.0L37.3 19.8L47.3 17.0L57.3 14.3L57.7 15.7L61.2 18.7L64.0 20.4L60.4 27.3L58.5 26.4L57.5 28.8L56.6 30.7L42.1 37.5L40.1 40.7L36.7 41.7L23.0 47.0L12.0 51.2L22.7 48.4L23.9 50.3L30.9 60.5L31.2 61.7L30.9 60.5L23.9 50.3L22.7 48.4L12.1 52.3L23.0 47.0L36.7 41.7L39.2 41.0L41.7 37.7L56.4 31.1L57.5 28.8L58.5 26.4L60.4 27.3L64.0 20.4L61.2 18.7L58.4 16.0L57.3 14.3L47.3 17.0L37.3 19.8L47.3 17.0L57.3 14.3L57.7 15.7L61.2 18.7L64.0 20.4L60.4 27.3L58.5 26.4L57.5 28.8L56.6 30.7L42.1 37.5L40.1 40.7L36.7 41.7L23.0 47.0L12.0 51.2L22.7 48.4L23.9 50.3L30.9 60.5L31.2 61.7"/><circle class="start" cx="31.2" cy="61.7" r="4"/></svg></span>
+          <b>Deniz kıyısı</b>
+          <small>İstanbul, 5 dk araba</small>
+        </label>
+      </div>
+      <div>
+        <input type="radio" name="pick" id="pick-park" />
+        <label class="pick" for="pick-park">
+          <span class="pick-art"><svg class="art" viewBox="0 0 76 76" aria-hidden="true"><path class="line" pathLength="1" d="M35.4 54.6L32.2 50.7L31.2 49.3L30.2 48.6L29.1 47.7L28.0 46.6L27.0 45.2L26.2 43.9L25.5 42.6L24.6 41.4L24.0 40.3L22.1 40.8L22.0 42.6L22.0 44.7L22.4 47.7L22.2 49.3L21.1 50.1L19.3 50.2L17.4 50.9L16.4 51.8L15.3 53.1L14.2 54.5L13.0 56.2L12.0 57.8L12.8 56.5L14.0 54.8L15.3 53.1L16.4 51.8L17.4 50.9L18.9 50.4L21.1 50.1L22.2 49.3L22.4 47.7L22.1 45.6L22.0 42.6L22.4 41.2L25.0 45.3L25.8 46.6L26.7 48.0L27.6 49.0L30.5 51.4L31.6 52.5L32.5 53.6L33.5 55.0L34.4 56.0L35.3 56.7L36.6 57.2L38.3 57.7L39.9 57.9L41.1 58.0L45.2 57.0L47.0 56.2L48.2 55.3L49.5 53.8L50.9 52.2L51.9 51.1L53.0 49.8L53.8 48.8L54.8 47.6L56.2 45.8L57.5 43.0L58.8 40.6L58.3 38.5L59.4 35.6L60.7 32.1L61.3 30.2L61.7 28.6L62.8 25.5L64.0 21.7L62.3 21.2L63.5 18.0L62.3 21.2L64.0 21.7L62.8 25.5L61.7 28.6L61.3 30.2L60.7 32.1L59.7 34.9L58.7 37.6L59.4 39.7L57.5 43.0L56.6 44.9L55.2 47.2L53.8 48.8L53.0 49.8L51.9 51.1L50.9 52.2L49.6 53.7L48.2 55.3L47.0 56.2L45.2 57.0L41.1 58.0L39.9 57.9L38.3 57.7L36.6 57.2L35.3 56.7L34.4 56.0L33.5 55.0L32.5 53.6L31.6 52.5L30.5 51.4L27.6 49.0L26.7 48.0L25.8 46.7L25.0 45.3L23.2 41.5L22.0 42.6L22.0 44.7L22.4 47.7L22.2 49.3L21.1 50.1L19.3 50.2L17.4 50.9L16.4 51.8L15.3 53.1L14.2 54.5L13.0 56.2L12.0 57.8L12.8 56.5L14.0 54.8L15.3 53.1L16.4 51.8L17.4 50.9L18.9 50.4L21.1 50.1L22.2 49.3L22.4 47.7L22.1 45.6L22.0 42.6L22.4 41.2L22.9 40.0L24.6 41.4L25.5 42.6L26.2 43.9L27.0 45.2L28.0 46.6L29.1 47.7L30.2 48.6L31.2 49.3L32.2 50.7L34.7 53.9L35.4 54.6"/><circle class="start" cx="35.4" cy="54.6" r="4"/></svg></span>
+          <b>Yeşilin içi</b>
+          <small>Ankara, 3 dk araba</small>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="stage">
+      <svg class="trace is-coast" viewBox="0 0 76 76" aria-hidden="true"><path class="line" pathLength="1" d="M13.4 19.8L16.2 20.4L15.1 22.4L13.5 25.4L13.8 26.8L14.3 28.8L15.8 29.3L17.2 30.5L20.3 32.8L21.7 33.9L23.5 35.3L25.0 36.5L26.7 37.7L28.3 39.1L29.5 40.2L30.5 41.3L31.8 41.1L30.0 43.0L29.5 44.7L28.2 46.8L26.4 48.8L24.6 50.5L24.6 51.9L23.0 54.2L21.1 54.5L20.2 55.7L17.6 58.0L14.8 59.8L13.2 60.8L12.0 61.6L13.2 60.8L14.8 59.8L17.3 58.1L19.6 55.2L21.1 54.5L23.0 54.2L24.0 52.9L24.6 51.4L25.9 49.0L28.2 46.8L29.6 45.2L29.5 43.7L31.2 41.6L32.5 40.7L36.0 40.1L40.4 39.9L43.9 39.8L47.9 37.9L49.2 36.1L50.8 36.3L53.5 32.2L55.4 28.7L57.3 25.1L59.1 21.6L60.3 19.4L62.2 16.9L62.9 15.9L64.0 14.4L62.9 15.9L62.2 16.9L60.3 19.4L59.1 21.6L57.3 25.1L55.4 28.7L53.5 32.2L51.6 35.8L49.2 36.1L48.4 37.4L44.8 39.8L40.4 39.9L36.0 40.1L33.5 40.2L31.8 41.1L30.5 41.3L29.5 40.2L28.3 39.1L26.7 37.7L25.3 36.6L25.4 33.7L25.5 32.4L25.9 29.6L26.5 26.7L26.7 25.1L26.8 23.5L25.2 23.2L21.6 22.5L19.7 22.0L16.2 20.4L13.4 19.8"/><circle class="start" cx="13.4" cy="19.8" r="1.3"/></svg>
+      <svg class="trace is-car" viewBox="0 0 76 76" aria-hidden="true"><path class="line" pathLength="1" d="M31.2 61.7L30.9 60.5L23.9 50.3L22.7 48.4L12.1 52.3L23.0 47.0L36.7 41.7L39.2 41.0L41.7 37.7L56.4 31.1L57.5 28.8L58.5 26.4L60.4 27.3L64.0 20.4L61.2 18.7L58.4 16.0L57.3 14.3L47.3 17.0L37.3 19.8L47.3 17.0L57.3 14.3L57.7 15.7L61.2 18.7L64.0 20.4L60.4 27.3L58.5 26.4L57.5 28.8L56.6 30.7L42.1 37.5L40.1 40.7L36.7 41.7L23.0 47.0L12.0 51.2L22.7 48.4L23.9 50.3L30.9 60.5L31.2 61.7L30.9 60.5L23.9 50.3L22.7 48.4L12.1 52.3L23.0 47.0L36.7 41.7L39.2 41.0L41.7 37.7L56.4 31.1L57.5 28.8L58.5 26.4L60.4 27.3L64.0 20.4L61.2 18.7L58.4 16.0L57.3 14.3L47.3 17.0L37.3 19.8L47.3 17.0L57.3 14.3L57.7 15.7L61.2 18.7L64.0 20.4L60.4 27.3L58.5 26.4L57.5 28.8L56.6 30.7L42.1 37.5L40.1 40.7L36.7 41.7L23.0 47.0L12.0 51.2L22.7 48.4L23.9 50.3L30.9 60.5L31.2 61.7L30.9 60.5L23.9 50.3L22.7 48.4L12.1 52.3L23.0 47.0L36.7 41.7L39.2 41.0L41.7 37.7L56.4 31.1L57.5 28.8L58.5 26.4L60.4 27.3L64.0 20.4L61.2 18.7L58.4 16.0L57.3 14.3L47.3 17.0L37.3 19.8L47.3 17.0L57.3 14.3L57.7 15.7L61.2 18.7L64.0 20.4L60.4 27.3L58.5 26.4L57.5 28.8L56.6 30.7L42.1 37.5L40.1 40.7L36.7 41.7L23.0 47.0L12.0 51.2L22.7 48.4L23.9 50.3L30.9 60.5L31.2 61.7"/><circle class="start" cx="31.2" cy="61.7" r="1.3"/></svg>
+      <svg class="trace is-park" viewBox="0 0 76 76" aria-hidden="true"><path class="line" pathLength="1" d="M35.4 54.6L32.2 50.7L31.2 49.3L30.2 48.6L29.1 47.7L28.0 46.6L27.0 45.2L26.2 43.9L25.5 42.6L24.6 41.4L24.0 40.3L22.1 40.8L22.0 42.6L22.0 44.7L22.4 47.7L22.2 49.3L21.1 50.1L19.3 50.2L17.4 50.9L16.4 51.8L15.3 53.1L14.2 54.5L13.0 56.2L12.0 57.8L12.8 56.5L14.0 54.8L15.3 53.1L16.4 51.8L17.4 50.9L18.9 50.4L21.1 50.1L22.2 49.3L22.4 47.7L22.1 45.6L22.0 42.6L22.4 41.2L25.0 45.3L25.8 46.6L26.7 48.0L27.6 49.0L30.5 51.4L31.6 52.5L32.5 53.6L33.5 55.0L34.4 56.0L35.3 56.7L36.6 57.2L38.3 57.7L39.9 57.9L41.1 58.0L45.2 57.0L47.0 56.2L48.2 55.3L49.5 53.8L50.9 52.2L51.9 51.1L53.0 49.8L53.8 48.8L54.8 47.6L56.2 45.8L57.5 43.0L58.8 40.6L58.3 38.5L59.4 35.6L60.7 32.1L61.3 30.2L61.7 28.6L62.8 25.5L64.0 21.7L62.3 21.2L63.5 18.0L62.3 21.2L64.0 21.7L62.8 25.5L61.7 28.6L61.3 30.2L60.7 32.1L59.7 34.9L58.7 37.6L59.4 39.7L57.5 43.0L56.6 44.9L55.2 47.2L53.8 48.8L53.0 49.8L51.9 51.1L50.9 52.2L49.6 53.7L48.2 55.3L47.0 56.2L45.2 57.0L41.1 58.0L39.9 57.9L38.3 57.7L36.6 57.2L35.3 56.7L34.4 56.0L33.5 55.0L32.5 53.6L31.6 52.5L30.5 51.4L27.6 49.0L26.7 48.0L25.8 46.7L25.0 45.3L23.2 41.5L22.0 42.6L22.0 44.7L22.4 47.7L22.2 49.3L21.1 50.1L19.3 50.2L17.4 50.9L16.4 51.8L15.3 53.1L14.2 54.5L13.0 56.2L12.0 57.8L12.8 56.5L14.0 54.8L15.3 53.1L16.4 51.8L17.4 50.9L18.9 50.4L21.1 50.1L22.2 49.3L22.4 47.7L22.1 45.6L22.0 42.6L22.4 41.2L22.9 40.0L24.6 41.4L25.5 42.6L26.2 43.9L27.0 45.2L28.0 46.6L29.1 47.7L30.2 48.6L31.2 49.3L32.2 50.7L34.7 53.9L35.4 54.6"/><circle class="start" cx="35.4" cy="54.6" r="1.3"/></svg>
+      <figure class="phone is-coast">
+        <img src="../assets/tr/hero.webp" width="780" height="1688" alt="Wend İzmir'de yeni açılmış: Sahil boyunca, %75 deniz, 5,1 km, 66 dk; Başla düğmesi, altında Yürüyüş, Koşu ve Bisiklet" fetchpriority="high" />
+      </figure>
+      <figure class="phone is-car">
+        <img src="../assets/tr/short.webp" width="780" height="1688" alt="Wend İstanbul'da yeni açılmış: Sahil boyunca, %100 deniz, 5 dk araba, 4,8 km, 63 dk; Arabayla git düğmesi" loading="lazy" />
+      </figure>
+      <figure class="phone is-park">
+        <img src="../assets/tr/park.webp" width="780" height="1688" alt="Wend Ankara'da yeni açılmış: Yeşilliğin içinden, %100 yeşil, 3 dk araba, 4,2 km, 56 dk; Arabayla git düğmesi" loading="lazy" />
       </figure>
     </div>
   </div>
 </section>
 
+<div class="ribbon divider" aria-hidden="true"><span class="k-town" style="flex-grow:0.133"></span><span class="k-sea" style="flex-grow:0.727"></span><span class="k-town" style="flex-grow:0.14"></span></div>
+
 <section class="section" id="land">
-  <div class="split">
-    <div class="copy reveal">
+  <div class="wrap split">
+    <div class="copy">
       <p class="eyebrow">Önce arazi</p>
       <h2>Bir sokak ancak güzelse rotaya girer.</h2>
       <p>Çoğu rota uygulaması seni herkesin zaten geçtiği sokaklardan götürür. Wend doğrudan araziyi okur: sahili, orman yollarını, seyir noktalarını, sakin patikaları ve gerçekten güzel sokakları. Sonra durduğun yerden başlayıp yine orada biten bir döngü kurar ve yolda geçeceğin yerleri adıyla yazar.</p>
       <p>Koylar, kumsallar, kayalıklar, göl kıyıları, zirveler, şelaleler, fenerler ve antik kentler. İşaretli yürüyüş yolları ve birçok haritada görünmeyen küçük patikalar.</p>
+      <ul class="made">
+        <li>
+          <strong>%75</strong>
+          <span class="what"><b>Deniz, kapıdan itibaren</b>İzmir Karşıyaka'da bir sahil yürüyüşü</span>
+          <div class="ribbon" aria-hidden="true"><span class="k-town" style="flex-grow:0.133"></span><span class="k-sea" style="flex-grow:0.727"></span><span class="k-town" style="flex-grow:0.14"></span></div>
+        </li>
+        <li>
+          <strong>%100</strong>
+          <span class="what"><b>Deniz, kısa bir sürüş ötede</b>İstanbul Göztepe'den gelen öneri</span>
+          <div class="ribbon" aria-hidden="true"><span class="k-sea" style="flex-grow:1"></span></div>
+        </li>
+        <li>
+          <strong>%100</strong>
+          <span class="what"><b>Yeşil, kısa bir sürüş ötede</b>Ankara Eryaman'dan gelen öneri</span>
+          <div class="ribbon" aria-hidden="true"><span class="k-green" style="flex-grow:0.488"></span><span class="k-town" style="flex-grow:0.023"></span><span class="k-green" style="flex-grow:0.488"></span></div>
+        </li>
+      </ul>
+      <ul class="key">
+        <li><i class="k-sea"></i>Deniz</li>
+        <li><i class="k-green"></i>Yeşil</li>
+        <li><i class="k-town"></i>Şehir</li>
+      </ul>
     </div>
-    <div class="visual reveal">
-      <figure class="shot">
-        <img src="../assets/tr/loop.webp" width="780" height="1688" alt="Uygulamada tamamlanmış bir sahil döngüsü: Sahil boyunca, 3,2 km, 41 dk, %90 deniz kenarı, yol üstündeki yerler" loading="lazy" />
+    <div class="visual">
+      <figure class="phone">
+        <img src="../assets/tr/loop.webp" width="780" height="1688" alt="Wend'de çizilmiş bir sahil rotası: Sahil boyunca, 5,1 km, 66 dk; manzara şeridi, yol üstündeki yerler ve Başla düğmesi" loading="lazy" />
       </figure>
     </div>
   </div>
 </section>
 
-<section class="section" id="modes">
-  <div class="split rev">
-    <div class="copy reveal">
+<section class="section tint" id="modes">
+  <div class="wrap split rev">
+    <div class="copy">
       <p class="eyebrow">Yürü, koş ya da pedal çevir</p>
       <h2>Üç hareket, üç ayrı rota.</h2>
       <p>Koşu merdivenden ve yumuşak kumdan kaçınır. Bisiklet yalnız bisiklete açık yollardan gider, tek yönlü sokağa ters yönden hiç girmez. Yürüyüş ise güzel yoldan gider, çünkü mesele o.</p>
       <p>Haritada bir koya, bir seyir noktasına ya da eski bir kaleye dokun, rota oradan geçecek şekilde kıvrılsın. En çok altı durak.</p>
     </div>
-    <div class="visual reveal">
-      <figure class="shot">
-        <img src="../assets/tr/ride.webp" width="780" height="1688" alt="Wend'de bisiklet seçili: süre yerine mesafeyle planlanan 10 millik sakin sokak rotası" loading="lazy" />
+    <div class="visual">
+      <figure class="phone">
+        <img src="../assets/tr/ride.webp" width="780" height="1688" alt="Wend'in çizdiği bir bisiklet rotası: uzunluğu, süresi ve tırmanışı, altında Başla düğmesi" loading="lazy" />
       </figure>
     </div>
   </div>
 </section>
 
 <section class="section" id="car">
-  <div class="split">
-    <div class="copy reveal">
+  <div class="wrap split">
+    <div class="copy">
       <p class="eyebrow">Arabayla daha uzağa</p>
       <h2>Arabayı park et. Unutulmaz bir yere yürü.</h2>
       <p>10, 25 ya da 50 km seç; Wend gitmeye değer yerleri, her birinde seni bekleyen yürüyüşle birlikte gösterir. Arabayı istediğin yere park et, döngü arabandan başlasın. Dönüş yolu yürüyüşten ayrı çizilir.</p>
+      <p class="far" aria-hidden="true"><span>10</span><span>25</span><span>50</span><small>km</small></p>
     </div>
-    <div class="visual reveal">
-      <figure class="shot">
-        <img src="../assets/tr/drive.webp" width="780" height="1688" alt="Sahilde işaretlenmiş araba ve çevresindeki 5, 15 ve 30 millik sürüş seçenekleri" loading="lazy" />
+    <div class="visual">
+      <figure class="phone">
+        <img src="../assets/tr/drive.webp" width="780" height="1688" alt="Wend'de seçenekler: başlangıç olarak Arabayla seçili; 10, 25 ya da 50 km" loading="lazy" />
       </figure>
     </div>
   </div>
 </section>
 
-<section class="section quiet" id="quiet">
-  <p class="eyebrow reveal">Sessiz tasarım</p>
-  <h2 class="reveal">İhtiyacın olan her şey. Dikkat isteyen hiçbir şey.</h2>
-  <div class="grid">
-    <article class="feature reveal">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
-      <h3>Hava durumu, sessizce</h3>
-      <p>Rüzgârlı günde rota ağaçlığa yaslanır. Sıcakta gölge arar. Yağmurdan sonra sağlam zeminde kalır. Hava durumu ekranı yok, sadece daha iyi bir yürüyüş.</p>
-    </article>
-    <article class="feature reveal">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M9.3 19V5M14.7 19v-7M20 19V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg>
-      <h3>Seni tanıyan tempo</h3>
-      <p>Süreler sabit bir tahminden değil, kendi yürüyüşlerinden ve önündeki yokuştan hesaplanır.</p>
-    </article>
-    <article class="feature reveal">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/></svg>
-      <h3>Saklamaya değer bir defter</h3>
-      <p>Her yürüyüş kendiliğinden, dönüp bakmak isteyeceğin küçük bir harita olarak kaydedilir. İstersen yürüyüşlerin Health Connect'e de gider.</p>
-    </article>
-    <article class="feature reveal">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.8" width="10" height="18.4" rx="2.4" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10.5 5.4h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 10v5l-1.8-1.8M12 15l1.8-1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      <h3>Telefon cebinde</h3>
-      <p>Ekran kilitliyken takip sürer. Rotadan çıkarsan hafif bir titreşim ve rotaya en kısa dönüş gelir. Uyarılar eşleşmiş saatine de düşebilir.</p>
-    </article>
-    <article class="feature reveal">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/><path d="M4 8.5 12 13l8-4.5M12 13v7" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/></svg>
-      <h3>İnternetsiz çalışır</h3>
-      <p>Sinyal gidince üzerinde olduğun rota çalışmaya devam eder. Wend Plus ile bütün bir bölgeyi yola çıkmadan indir.</p>
-    </article>
-    <article class="feature reveal">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
-      <h3>Üyelik yok. Reklam yok.</h3>
-      <p>Aç ve yürü. Kayıt olunacak bir şey, takip edilecek bir akış yok.</p>
-    </article>
+<section class="section tint quiet" id="quiet">
+  <div class="wrap">
+    <p class="eyebrow">Sessiz tasarım</p>
+    <h2>İhtiyacın olan her şey. Dikkat isteyen hiçbir şey.</h2>
+    <div class="grid">
+      <article class="feature">
+        <h3>Hava durumu, sessizce</h3>
+        <p>Rüzgârlı günde rota ağaçlığa yaslanır. Sıcakta gölge arar. Yağmurdan sonra sağlam zeminde kalır. Hava durumu ekranı yok, sadece daha iyi bir yürüyüş.</p>
+      </article>
+      <article class="feature">
+        <h3>Seni tanıyan tempo</h3>
+        <p>Süreler sabit bir tahminden değil, kendi yürüyüşlerinden ve önündeki yokuştan hesaplanır.</p>
+      </article>
+      <article class="feature">
+        <h3>Saklamaya değer bir defter</h3>
+        <p>Her yürüyüş kendiliğinden, dönüp bakmak isteyeceğin küçük bir harita olarak kaydedilir. İstersen yürüyüşlerin Health Connect'e de gider.</p>
+      </article>
+      <article class="feature">
+        <h3>Telefon cebinde</h3>
+        <p>Ekran kilitliyken takip sürer. Rotadan çıkarsan hafif bir titreşim ve rotaya en kısa dönüş gelir. Uyarılar eşleşmiş saatine de düşebilir.</p>
+      </article>
+      <article class="feature">
+        <h3>İnternetsiz çalışır</h3>
+        <p>Sinyal gidince üzerinde olduğun rota çalışmaya devam eder. Wend Plus ile bütün bir bölgeyi yola çıkmadan indir.</p>
+      </article>
+      <article class="feature">
+        <h3>Üyelik yok. Reklam yok.</h3>
+        <p>Aç ve yürü. Kayıt olunacak bir şey, takip edilecek bir akış yok.</p>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="section" id="plus">
-  <div class="plus-card reveal">
-    <div class="plus-copy">
+<section class="section band" id="plus">
+  <div class="wrap split">
+    <div class="copy">
       <p class="eyebrow">Wend Plus</p>
       <h2>Daha uzağa gittiğin günler için.</h2>
       <p>Sınırsız arabayla gezi, haftada biri ücretsiz. Dünyanın her yerinde yürüyüş planlama. Bütün bir bölge için internetsiz harita. Rotanı saatine gönderme. Yıllık planı 14 gün ücretsiz dene.</p>
-      <a class="btn btn-dark" href="mailto:wendapp.support@gmail.com?subject=Wend%20erken%20erisim">Erken erişim iste</a>
+      <a class="btn" href="mailto:wendapp.support@gmail.com?subject=Wend%20erken%20erisim">Erken erişim iste</a>
     </div>
-    <div class="plus-phone">
-      <figure class="shot plus-shot">
-        <img src="../assets/tr/dark.webp" width="780" height="1688" alt="Aynı sahil gece, uygulamanın koyu harita stilinde" loading="lazy" />
+    <div class="visual">
+      <figure class="phone">
+        <img src="../assets/tr/dark.webp" width="780" height="1688" alt="Aynı sahil önerisi gece, uygulamanın koyu görünümünde" loading="lazy" />
       </figure>
     </div>
   </div>
 </section>
 
 <section class="final">
-  <p class="eyebrow reveal">Ücretsiz başla</p>
-  <h2 class="reveal">Sıradaki yürüyüşün zaten yakınında.</h2>
-  <div class="cta-row center reveal">
+  <p class="eyebrow">Ücretsiz başla</p>
+  <h2>Sıradaki yürüyüşün zaten yakınında.</h2>
+  <div class="cta-row">
     <a class="btn btn-play" href="mailto:wendapp.support@gmail.com?subject=Wend%20erken%20erisim">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span>Erken erişim iste</span>
     </a>
   </div>
 </section>
+
+<div class="ribbon divider" aria-hidden="true"><span class="k-green" style="flex-grow:0.488"></span><span class="k-town" style="flex-grow:0.023"></span><span class="k-green" style="flex-grow:0.488"></span></div>
 
 </main>
 
@@ -291,6 +285,5 @@
   </div>
 </footer>
 
-<script src="../app.js" defer></script>
 </body>
 </html>

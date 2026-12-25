@@ -54,7 +54,7 @@ gizlilik.html      Gizlilik politikasi (TR)
 terms.html         Terms of service (EN)
 hesap-silme.html   Account deletion, EN + TR (Google Play requirement)
 404.html           GitHub Pages 404 page
-styles.css         the whole design (cream ground, bordeaux route), also used by the legal pages
+styles.css         the whole design (cool white, near-black ink, raspberry route), also used by the legal pages
 app.js             reveal-on-scroll only
 assets/            screenshots (assets/tr/ holds the Turkish app screens), icon, og.png
 sitemap.xml robots.txt llms.txt
@@ -74,7 +74,7 @@ the four legal pages and `llms.txt`, and change the labels back to "Get it on Go
 
 - Every sentence must describe something the app actually does. When a feature changes, the copy changes with it.
 - English is the primary language, Turkish is the second. Keep both pages in step, including `hreflang`, `sitemap.xml` and `llms.txt`.
-- Screenshots are real 390x844 app captures (EN and TR, light and dark), taken from the built app in a browser. The source images live in the app repo under `store/site-shots/`. To retake them after a UI change, build the app, serve `dist`, then run `node tools/site-shots.mjs --site D:/Projelerim/wend-site` in the app repo. Keep the OpenStreetMap attribution visible in the map screenshots and in the footer.
+- Screenshots are real 390x844 app captures (EN and TR, light and dark), taken from the built app in a browser. The source images live in the app repo under `store/site-shots/`. To retake them after a UI change, build the app, serve `dist`, then run `node tools/site-shots.mjs --site <path to this repo>` in the app repo. Keep the OpenStreetMap attribution visible in the map screenshots and in the footer.
 - Absolute site paths appear only in `404.html` (`/wend-site/`). If a custom domain is added, that file and the canonical/OG URLs are the things to change.
 
 ### Preview and deploy
